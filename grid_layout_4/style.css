@@ -1,0 +1,38 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/********/
+
+main {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.grid_2col_1-1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 768px) {
+  .grid_2col_1-1 {
+    gap: 25px;
+  }
+  .grid_2col_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+  }
+  .order {
+    order: -1;
+  }
+}
